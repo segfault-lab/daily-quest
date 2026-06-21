@@ -1,0 +1,17 @@
+{
+  "name": "Daily Quest",
+  "short_name": "Daily Quest",
+  "description": "경건생활 streak 챌린지",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111827",
+  "theme_color": "#111827",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
